@@ -20,7 +20,7 @@ async function insertValue(type, gender, amount, datetime, description, id) {
             throw new Error("Erro ao inserir valor")
         }
 
-        return data;
+        return insertValue;
 
     } catch (error) {
         console.error("Erro no banco de dados ao buscar dados do usuário | ", error);
